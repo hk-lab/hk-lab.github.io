@@ -1,0 +1,77 @@
+/* Publications trial only; original style.css is unchanged. */
+#container, #header_frame header, #footer_frame footer {max-width:100%; box-sizing:border-box;}
+#container {overflow:visible;}
+body.publications-preview {font-weight:400;}
+.publications-preview a:focus-visible, .publications-preview input:focus-visible,
+.publications-preview select:focus-visible, .publications-preview button:focus-visible {outline:2px solid #1a81d0;outline-offset:3px;}
+.pub-section {margin-bottom:2rem;}
+.pub-section h2 {margin-top:28px;}
+.pub-section .pub-year-heading {background:#eaf4fb;color:#005ba1; border-left:4px solid #1a81d0; font-size:17px; font-weight:600; padding:8px 12px; margin:22px 10px 10px; width:auto; box-sizing:border-box;}
+.pub-section .pub-year-heading::after {display:none;}
+.pub-section ol.publications {margin:0 10px 10px 42px;}
+.pub-section ol.publications li {margin:0 0 8px; padding:9px 10px; text-align:left; overflow-wrap:anywhere;}
+.pub-section ol.publications li:nth-child(even){background:#fff;}
+.pub-section ol.publications li.pub-even{background:#fff;}
+.pub-section .pub-title {font-weight:400;color:#222;}
+.pub-section .pub-links {display:flex; flex-wrap:wrap; gap:5px 14px; margin:6px 0 3px; align-items:baseline;}
+.pub-section .pub-links a {min-width:0;overflow-wrap:anywhere; text-decoration:underline; text-underline-offset:2px;}
+.pub-section .pub-status {display:flex; flex-wrap:wrap; align-items:baseline; gap:5px 9px; margin:5px 0 2px; font-size:.92em;}
+.pub-section .pub-status-label {background:#e7f1ec;color:#235a40;border-radius:3px;padding:2px 6px;font-weight:600;}
+.pub-section .container {display:flex;flex-wrap:wrap;justify-content:flex-end;align-items:center;gap:4px 10px; margin-top:4px;}
+.pub-section .container>.cell {display:flex;justify-content:flex-end;min-width:0;max-width:100%;}
+.pub-section .container>.cell:empty {display:none;}
+.pub-section .container>.cell:not(:has(span, a, img, iframe)) {display:none;}
+.pub-section .container2 {overflow-wrap:anywhere;}
+#publication-filter {background:#f3f8fc;border:1px solid #b8d6e9;border-radius:5px;padding:12px;margin:12px 10px 14px;display:flex;flex-wrap:wrap;align-items:end;gap:10px;box-sizing:border-box;}
+#publication-filter .pub-field {display:flex; flex-direction:column; gap:3px; min-width:0;}
+#publication-filter .pub-keyword {flex:1 1 185px;}
+#publication-filter select,#publication-filter input,#publication-filter button {max-width:100%; box-sizing:border-box; min-height:34px; padding:5px 8px;border:1px solid #9cb7cb;border-radius:3px;background:#fff;color:#222;font:inherit;}
+#publication-filter button {cursor:pointer;color:#005ba1;}
+#pub-count {color:#476477;padding-bottom:6px;white-space:nowrap;}
+#pub-empty {margin:14px 20px;}
+.pub-section [hidden],#publication-filter[hidden],#pub-empty[hidden] {display:none!important;}
+.publications-preview main a {overflow-wrap:anywhere;}
+.publications-preview main table {max-width:calc(100% - 20px);overflow-wrap:anywhere;}
+@media screen and (max-width:959px){
+  .publications-preview #container {width:100%;padding:0 12px;}
+  .publications-preview header {width:100%;padding:0 12px;}
+  .publications-preview header h1 {left:12px;}
+  .publications-preview #hnav_lang {right:12px;}
+  .publications-preview #hnav_home {right:122px;}
+  .publications-preview header nav ul#menu li {padding-left:1.3em;}
+  .publications-preview footer {width:100%;padding:12px;}
+}
+@media screen and (max-width:680px){
+  .publications-preview #header_frame {height:auto;margin-bottom:12px;}
+  .publications-preview header,.publications-preview header.en {height:auto;display:flex;flex-wrap:wrap;justify-content:flex-end;align-items:center;gap:4px;padding:8px 10px 0;}
+  .publications-preview header h1,.publications-preview header.en h1 {position:static;order:3;width:100%;margin:4px 0 0;}
+  .publications-preview header h1 img,.publications-preview header.en h1 img {width:auto;max-width:100%;height:auto;}
+  .publications-preview #hnav_lang,.publications-preview #hnav_home {position:static;width:94px;}
+  .publications-preview #hnav_lang img,.publications-preview #hnav_home img {width:100%;}
+  .publications-preview header nav,.publications-preview header nav.en {position:static;order:4;width:100%;margin:6px 0 0;}
+  .publications-preview ul#menu {display:flex;flex-wrap:wrap;justify-content:center;gap:8px 12px;width:100%;margin:0;}
+  .publications-preview header nav ul#menu li {padding:0;text-align:center;}
+  .publications-preview ul#menu li a {font-size:12px;line-height:1.35;padding:4px 0;}
+  .publications-preview ul#menu li a span.small {font-size:10px;}
+  .publications-preview #container {padding:0 9px;}
+  .publications-preview main h2 {width:auto;box-sizing:border-box;margin:16px 0 10px;padding:9px 10px;font-size:18px;line-height:1.3;}
+  .pub-section .pub-year-heading {margin:16px 1px 8px;font-size:16px;}
+  .pub-section ol.publications {margin-left:34px;margin-right:0;}
+  .pub-section ol.publications li {padding:7px 6px 9px;}
+  #publication-filter {margin:8px 0 12px;padding:9px;gap:8px;}
+  #publication-filter .pub-field {flex:1 1 135px;}
+  #publication-filter .pub-keyword {flex:1 1 100%;}
+  #publication-filter select,#publication-filter input {width:100%; min-height:40px;}
+  .pub-section .container {justify-content:flex-start;}
+  .publications-preview table {display:block;overflow-x:auto;max-width:100%;margin-left:auto;margin-right:auto;}
+  .publications-preview #page-top {width:32px;height:20px;padding:8px;bottom:9px;right:5px;}
+  .publications-preview #page-top .arrow {left:17px;top:12px;}
+}
+@media print {#publication-filter{display:none!important;} .pub-section .pub-year-heading{break-after:avoid;}}
+
+/* Keep all publication entries white, including legacy lists; year backgrounds unchanged. */
+.publications-preview ol.publications li,.publications-preview ol.publications li:nth-child(even){background:#fff;}
+
+/* Alternate white and Media-style gray in conference and invited-talk lists only. */
+html[lang="en"] .publications-preview section:has(> h2[id="4"]) > ol.publications > li:nth-child(odd),
+html[lang="ja"] .publications-preview section:has(> h2[id="6"], > h2[id="7"]) > ol.publications > li:nth-child(odd) {background:#F9F9F9;}

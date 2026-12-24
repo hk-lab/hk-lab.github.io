@@ -1,0 +1,14 @@
+/* Small, independent analytics controls; no effect on existing page content. */
+.hk-analytics-settings {display:inline-block;margin-left:12px;padding:3px 7px;background:#fff;color:#155482;border:1px solid #a7c6d8;border-radius:3px;font:inherit;cursor:pointer;}
+.hk-analytics-panel[hidden]{display:none!important;}
+.hk-analytics-panel {position:fixed;bottom:12px;right:12px;width:min(475px,calc(100% - 24px));max-height:calc(100% - 24px);overflow:auto;box-sizing:border-box;z-index:10000;padding:16px;background:#fff;color:#222;border:1px solid #84a9be;border-radius:6px;box-shadow:0 5px 22px #0003;font:14px/1.6 Arial,sans-serif;text-align:left;}
+.hk-analytics-panel h2{margin:0 0 8px;font-size:17px;color:#155482;background:none;width:auto;padding:0;}
+.hk-analytics-panel h2::after{display:none;}
+.hk-analytics-panel p{margin:8px 0;padding:0;}
+.hk-analytics-panel a{color:#005ba1;text-decoration:underline;}
+.hk-analytics-controls{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;}
+.hk-analytics-controls button{font:inherit;padding:6px 10px;border:1px solid #7395aa;background:#fff;border-radius:4px;color:#143f5b;cursor:pointer;}
+.hk-analytics-controls button:disabled{opacity:.5;cursor:default;}
+.hk-analytics-status{color:#526675;}
+.hk-analytics-panel button:focus-visible,.hk-analytics-settings:focus-visible{outline:2px solid #005ba1;outline-offset:2px;}
+@media print{.hk-analytics-settings,.hk-analytics-panel{display:none!important;}}
